@@ -13,6 +13,6 @@ int main()
 
     printf("Simple Interest = %.2f\n", si);
     printf("Compound Interest = %.2f", ci);
-
+ printf(“\n25331A05G6\n”);
     return 0;
 }
