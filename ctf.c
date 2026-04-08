@@ -15,6 +15,6 @@ int main()
 
     c = (f - 32) * 5/9;
     printf("Temperature in Celsius = %.2f", c);
-
+ printf(“\n25331A05G6\n”);
     return 0;
 }
